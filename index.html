@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="SofiaWilkinston - Transform Your Book Into a Bestseller. Professional book marketing services with proven Amazon ranking strategies worldwide.">
+    <meta name="keywords" content="book marketing, bestseller, Amazon ranking, book promotion, SofiaWilkinston">
+    <meta name="author" content="SofiaWilkinston">
+    <title>SofiaWilkinston - Transform Your Book Into a Bestseller | Professional Book Marketing Services Worldwide</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { navy: '#0A2540', teal: '#00D4C8', lightbg: '#F8FAFC' },
+                    fontFamily: { 'sans': ['Inter', 'system-ui', 'sans-serif'] },
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body { background-color: #F8FAFC; font-family: 'Inter', sans-serif; }
+        .hover-scale { transition: all 0.3s ease; }
+        .hover-scale:hover { transform: translateY(-5px); box-shadow: 0 20px 25px -12px rgba(0,0,0,0.15); }
+        .mobile-menu { transition: transform 0.3s ease-in-out; }
+        .testimonial-carousel { overflow-x: auto; scrollbar-width: thin; scroll-snap-type: x mandatory; }
+        .testimonial-carousel::-webkit-scrollbar { height: 6px; }
+        .testimonial-carousel::-webkit-scrollbar-track { background: #e2e8f0; border-radius: 8px; }
+        .testimonial-carousel::-webkit-scrollbar-thumb { background: #00D4C8; border-radius: 8px; }
+        .testimonial-card { scroll-snap-align: start; flex-shrink: 0; width: 380px; }
+        @media (max-width: 768px) { .testimonial-card { width: 85%; } }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Sticky Navbar -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm shadow-md border-b border-gray-200">
+        <div class="container mx-auto px-4 md:px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl md:text-3xl font-extrabold tracking-tight text-navy hover:text-teal transition">SofiaWilkinston</a>
+            <nav class="hidden md:flex space-x-8 items-center text-gray-700 font-medium">
+                <a href="index.html" class="hover:text-teal transition">Home</a>
+                <a href="about.html" class="hover:text-teal transition">About</a>
+                <a href="services.html" class="hover:text-teal transition">Services</a>
+                <a href="#results" class="hover:text-teal transition">Results</a>
+                <a href="#how-it-works" class="hover:text-teal transition">How It Works</a>
+                <a href="blog.html" class="hover:text-teal transition">Insights</a>
+                <a href="#contact" class="hover:text-teal transition">Contact</a>
+            </nav>
+            <button id="mobileMenuBtn" class="md:hidden text-navy focus:outline-none p-2">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+        </div>
+        <div id="mobileMenu" class="fixed inset-0 bg-navy z-50 transform translate-x-full transition-transform duration-300 md:hidden">
+            <div class="flex justify-between items-center p-6 border-b border-teal/20">
+                <span class="text-white text-2xl font-bold">SofiaWilkinston</span>
+                <button id="closeMobileMenu" class="text-white text-3xl">&times;</button>
+            </div>
+            <div class="flex flex-col items-center justify-center h-full space-y-8 text-white text-xl">
+                <a href="index.html" class="hover:text-teal transition">Home</a>
+                <a href="about.html" class="hover:text-teal transition">About</a>
+                <a href="services.html" class="hover:text-teal transition">Services</a>
+                <a href="#results" class="hover:text-teal transition">Results</a>
+                <a href="#how-it-works" class="hover:text-teal transition">How It Works</a>
+                <a href="blog.html" class="hover:text-teal transition">Insights</a>
+                <a href="#contact" class="hover:text-teal transition">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="relative overflow-hidden bg-gradient-to-br from-white via-lightbg to-teal/5 py-20 md:py-28">
+            <div class="container mx-auto px-4 md:px-6 relative z-10">
+                <div class="text-center max-w-4xl mx-auto">
+                    <h1 class="text-5xl md:text-7xl font-extrabold text-navy tracking-tight mb-4">Transform Your Book<br>Into a Bestseller</h1>
+                    <p class="text-xl md:text-2xl text-gray-600 max-w-3xl mx-auto mb-8">Proven book promotion strategies that have helped thousands of authors reach #1 rankings on Amazon. Data-driven campaigns. Real results. Your success story starts here.</p>
+                    <div class="flex flex-wrap justify-center gap-6 mb-10">
+                        <div class="bg-white rounded-xl shadow-md px-6 py-3"><span class="font-bold text-navy text-lg">6+ Years</span><span class="text-gray-500 ml-2">of Excellence</span></div>
+                        <div class="bg-white rounded-xl shadow-md px-6 py-3"><span class="font-bold text-navy text-lg">2,500+</span><span class="text-gray-500 ml-2">Books Promoted</span></div>
+                        <div class="bg-white rounded-xl shadow-md px-6 py-3"><span class="font-bold text-navy text-lg">94%</span><span class="text-gray-500 ml-2">Success Rate</span></div>
+                    </div>
+                    <a href="#free-strategy" class="inline-block bg-teal text-navy font-bold px-8 py-4 rounded-full text-lg shadow-lg hover:shadow-xl transition-all">Get Your Free Promotional Strategy →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Results That Speak Louder Than Words -->
+        <section id="results" class="py-20 bg-white">
+            <div class="container mx-auto px-4 md:px-6 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold text-navy mb-4">Results That Speak Louder Than Words</h2>
+                <p class="text-gray-500 max-w-2xl mx-auto mb-12">Data-backed achievements that prove our expertise in launching books to the top.</p>
+                <div class="grid md:grid-cols-4 gap-8">
+                    <div class="bg-lightbg p-6 rounded-2xl shadow-sm hover-scale"><div class="text-4xl font-black text-teal mb-2">87%</div><p class="font-semibold">Campaign Success Rate</p></div>
+                    <div class="bg-lightbg p-6 rounded-2xl shadow-sm hover-scale"><div class="text-4xl font-black text-teal mb-2">340%</div><p class="font-semibold">Average Sales Increase</p></div>
+                    <div class="bg-lightbg p-6 rounded-2xl shadow-sm hover-scale"><div class="text-4xl font-black text-teal mb-2">2,500+</div><p class="font-semibold">Books Successfully Promoted</p></div>
+                    <div class="bg-lightbg p-6 rounded-2xl shadow-sm hover-scale"><div class="text-4xl font-black text-teal mb-2">6+ Years</div><p class="font-semibold">Proven Excellence</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Track Record -->
+        <section class="py-16 bg-lightbg">
+            <div class="container mx-auto px-4 md:px-6">
+                <h2 class="text-3xl font-bold text-navy text-center mb-12">Our Track Record</h2>
+                <div class="grid md:grid-cols-4 gap-6">
+                    <div class="bg-white rounded-xl p-6 shadow-sm text-center"><p class="text-teal text-2xl font-bold mb-2">🏆 450+</p><p class="font-medium">indie authors reached Amazon Top 100</p></div>
+                    <div class="bg-white rounded-xl p-6 shadow-sm text-center"><p class="text-teal text-2xl font-bold mb-2">💰 $12M+</p><p class="font-medium">Generated in book sales</p></div>
+                    <div class="bg-white rounded-xl p-6 shadow-sm text-center"><p class="text-teal text-2xl font-bold mb-2">92%</p><p class="font-medium">Client retention rate</p></div>
+                    <div class="bg-white rounded-xl p-6 shadow-sm text-center"><p class="text-teal text-2xl font-bold mb-2">📚 24+</p><p class="font-medium">Expertise across genres</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Authors Choose Us -->
+        <section class="py-20 bg-white">
+            <div class="container mx-auto px-4 md:px-6">
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <h2 class="text-3xl font-bold text-navy mb-6">Why Authors Choose Us</h2>
+                        <div class="space-y-4">
+                            <div class="flex gap-3"><span class="text-teal text-xl">✓</span><p class="text-gray-700">Proven Amazon algorithm expertise & ranking strategies that deliver results</p></div>
+                            <div class="flex gap-3"><span class="text-teal text-xl">✓</span><p class="text-gray-700">Dedicated campaign manager + transparent reporting with weekly updates</p></div>
+                            <div class="flex gap-3"><span class="text-teal text-xl">✓</span><p class="text-gray-700">Tailored for fiction, non-fiction, and niche genres with custom approaches</p></div>
+                            <div class="flex gap-3"><span class="text-teal text-xl">✓</span><p class="text-gray-700">Data-first optimization with real-time adjustments for maximum ROI</p></div>
+                        </div>
+                    </div>
+                    <div class="bg-teal/10 p-8 rounded-2xl border-l-8 border-teal">
+                        <p class="text-xl italic text-navy/80">“SofiaWilkinston didn't just promote my book — they transformed my author career. The #1 Amazon ranking was just the beginning of an incredible journey.”</p>
+                        <p class="mt-4 font-bold">— Emma Rivers, Bestselling Thriller Author</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Get Your Free Promotional Strategy -->
+        <section id="free-strategy" class="py-20 bg-gradient-to-r from-navy/5 to-teal/5">
+            <div class="container mx-auto px-4 md:px-6 max-w-4xl text-center">
+                <h2 class="text-3xl md:text-4xl font-bold text-navy mb-4">Get Your Free Promotional Strategy</h2>
+                <p class="text-gray-600 mb-6">Upload your book cover and receive a personalized promotional strategy with target audience insights, sales projections, and recommended packages—absolutely free!</p>
+                <div id="dropzone" class="border-2 border-dashed border-teal rounded-2xl p-8 bg-white/60 cursor-pointer transition hover:bg-teal/5">
+                    <div class="flex flex-col items-center">
+                        <svg class="w-12 h-12 text-teal mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12"></path></svg>
+                        <p class="text-gray-500">Drag & drop your book cover (JPG/PNG, max 5MB) or click to browse</p>
+                        <input type="file" id="coverUpload" accept="image/jpeg,image/png" class="hidden">
+                        <button id="uploadBtn" class="mt-4 bg-teal text-navy px-5 py-2 rounded-full text-sm font-semibold">Choose file</button>
+                        <div id="previewContainer" class="mt-4 hidden"><img id="previewImg" class="h-24 rounded shadow" alt="preview"><p class="text-sm text-green-600 mt-1">Upload ready!</p></div>
+                    </div>
+                </div>
+                <p class="mt-6 text-sm text-gray-500">Or enter your book details manually → <a href="#contact" class="text-teal font-bold">Contact Us Directly</a></p>
+            </div>
+        </section>
+
+        <!-- Promotion Samples & Results -->
+        <section class="py-20 bg-white">
+            <div class="container mx-auto px-4 md:px-6">
+                <h2 class="text-3xl font-bold text-center text-navy mb-12">Promotion Samples & Results</h2>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-lightbg rounded-xl p-6 shadow-sm hover-scale"><h3 class="text-xl font-bold mb-2">Amazon Ranking Boost</h3><p class="text-teal font-semibold">15K → #8 Overall, 340% sales increase</p><p class="text-gray-500 text-sm mt-2">Generated 2.1K verified reviews</p></div>
+                    <div class="bg-lightbg rounded-xl p-6 shadow-sm hover-scale"><h3 class="text-xl font-bold mb-2">Social Media Campaign</h3><p class="text-teal font-semibold">2.3M impressions, 200K+ engagement</p><p class="text-gray-500 text-sm mt-2">3x sales spike</p></div>
+                    <div class="bg-lightbg rounded-xl p-6 shadow-sm hover-scale"><h3 class="text-xl font-bold mb-2">Email Marketing Blast</h3><p class="text-teal font-semibold">34% conversion rate</p><p class="text-gray-500 text-sm mt-2">12K+ clicks</p></div>
+                    <div class="bg-lightbg rounded-xl p-6 shadow-sm hover-scale"><h3 class="text-xl font-bold mb-2">Editorial Reviews</h3><p class="text-teal font-semibold">20+ Top 500 reviews</p><p class="text-gray-500 text-sm mt-2">Avg rating 4.8</p></div>
+                    <div class="bg-lightbg rounded-xl p-6 shadow-sm hover-scale"><h3 class="text-xl font-bold mb-2">Kindle Unlimited Push</h3><p class="text-teal font-semibold">1.2M page reads</p><p class="text-gray-500 text-sm mt-2">Top 20 KU charts</p></div>
+                    <div class="bg-lightbg rounded-xl p-6 shadow-sm hover-scale"><h3 class="text-xl font-bold mb-2">Bookbub Featured Deal</h3><p class="text-teal font-semibold">5,000+ units sold</p><p class="text-gray-500 text-sm mt-2">#1 Bestseller tag</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our 3-Phase Success System -->
+        <section id="how-it-works" class="py-20 bg-lightbg">
+            <div class="container mx-auto px-4 md:px-6">
+                <h2 class="text-3xl font-bold text-center text-navy mb-12">Our 3-Phase Success System</h2>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-white p-6 rounded-2xl shadow-md"><div class="text-3xl font-black text-teal mb-2">Phase 1</div><div class="text-2xl font-bold mb-4">Initial Setup – 30%</div><ul class="space-y-2 text-gray-600 list-disc pl-5"><li>Author consultation & market research</li><li>Keyword optimization & metadata audit</li><li>Cover & listing enhancement</li><li>Launch timeline blueprint</li></ul></div>
+                    <div class="bg-white p-6 rounded-2xl shadow-md"><div class="text-3xl font-black text-teal mb-2">Phase 2</div><div class="text-2xl font-bold mb-4">Promotion Execution – 40%</div><ul class="space-y-2 text-gray-600 list-disc pl-5"><li>Targeted ad campaigns (Amazon/Facebook)</li><li>Influencer & reviewer outreach</li><li>Email marketing to 100K+ readers</li><li>Daily ranking monitoring</li></ul></div>
+                    <div class="bg-white p-6 rounded-2xl shadow-md"><div class="text-3xl font-black text-teal mb-2">Phase 3</div><div class="text-2xl font-bold mb-4">Results Delivery – 30%</div><ul class="space-y-2 text-gray-600 list-disc pl-5"><li>Performance dashboard & analytics</li><li>Maintain bestseller status</li><li>Post-campaign strategy review</li><li>Long-term positioning plan</li></ul></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Author Success Stories -->
+        <section id="success-stories" class="py-20 bg-white">
+            <div class="container mx-auto px-4 md:px-6">
+                <h2 class="text-3xl font-bold text-center text-navy mb-4">Author Success Stories</h2>
+                <p class="text-center text-gray-500 mb-10">Real authors, real rankings, real revenue growth</p>
+                <div class="testimonial-carousel flex gap-6 overflow-x-auto pb-6 snap-x justify-start">
+                    <div class="testimonial-card bg-lightbg rounded-2xl p-6 shadow-md"><div class="w-12 h-12 rounded-full bg-teal flex items-center justify-center text-white font-bold text-xl">SM</div><p class="mt-4 italic text-gray-700">“#1 in Historical Fiction within 2 weeks! Sales increased 278%.”</p><p class="font-bold mt-3">Sarah Mitchell</p><p class="text-sm text-gray-500">Historical Fiction • #1 Bestseller</p><div class="mt-2 text-teal text-sm">+278% sales</div></div>
+                    <div class="testimonial-card bg-lightbg rounded-2xl p-6 shadow-md"><div class="w-12 h-12 rounded-full bg-teal flex items-center justify-center text-white font-bold text-xl">JC</div><p class="mt-4 italic text-gray-700">“My sales skyrocketed by 410%, hit #2 in Kindle store.”</p><p class="font-bold mt-3">James Chen</p><p class="text-sm text-gray-500">Thriller • #2 Kindle Store</p><div class="mt-2 text-teal text-sm">+410% revenue</div></div>
+                    <div class="testimonial-card bg-lightbg rounded-2xl p-6 shadow-md"><div class="w-12 h-12 rounded-full bg-teal flex items-center justify-center text-white font-bold text-xl">EP</div><p class="mt-4 italic text-gray-700">“Reached Top 10 in Business & Money. Game-changer!”</p><p class="font-bold mt-3">Emma Peterson</p><p class="text-sm text-gray-500">Business • #7 Bestseller</p><div class="mt-2 text-teal text-sm">+520% units sold</div></div>
+                    <div class="testimonial-card bg-lightbg rounded-2xl p-6 shadow-md"><div class="w-12 h-12 rounded-full bg-teal flex items-center justify-center text-white font-bold text-xl">MR</div><p class="mt-4 italic text-gray-700">“Sales doubled month over month. Expert team!”</p><p class="font-bold mt-3">Michael Rodriguez</p><p class="text-sm text-gray-500">Mystery • 94% retention</p><div class="mt-2 text-teal text-sm">+200% monthly</div></div>
+                    <div class="testimonial-card bg-lightbg rounded-2xl p-6 shadow-md"><div class="w-12 h-12 rounded-full bg-teal flex items-center justify-center text-white font-bold text-xl">LT</div><p class="mt-4 italic text-gray-700">“Achieved #1 in 3 categories! Spot on strategy.”</p><p class="font-bold mt-3">Lisa Thompson</p><p class="text-sm text-gray-500">Sci-Fi • Triple #1</p><div class="mt-2 text-teal text-sm">#1 in 3 categories</div></div>
+                    <div class="testimonial-card bg-lightbg rounded-2xl p-6 shadow-md"><div class="w-12 h-12 rounded-full bg-teal flex items-center justify-center text-white font-bold text-xl">DK</div><p class="mt-4 italic text-gray-700">“YA debut hit Top 100. 340% sales increase in 30 days!”</p><p class="font-bold mt-3">David Kim</p><p class="text-sm text-gray-500">Young Adult • Top 100</p><div class="mt-2 text-teal text-sm">+340% sales</div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Book Marketing Insights -->
+        <section id="insights" class="py-20 bg-lightbg">
+            <div class="container mx-auto px-4 md:px-6">
+                <h2 class="text-3xl font-bold text-center text-navy mb-12">Book Marketing Insights</h2>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-white rounded-xl overflow-hidden shadow-md hover-scale"><div class="p-6"><p class="text-teal text-sm font-semibold">January 15, 2024 • 8 min read</p><h3 class="text-xl font-bold mt-2">10 Proven Strategies to Boost Your Amazon Book Rankings in 2024</h3><p class="text-gray-500 mt-2">Discover the latest Amazon algorithm secrets that helped our clients achieve #1 bestseller status.</p><a href="blog-1.html" class="inline-block mt-4 text-teal font-semibold hover:underline">Read Full Article →</a></div></div>
+                    <div class="bg-white rounded-xl overflow-hidden shadow-md hover-scale"><div class="p-6"><p class="text-teal text-sm font-semibold">January 10, 2024 • 12 min read</p><h3 class="text-xl font-bold mt-2">The Complete Guide to Book Launch Marketing</h3><p class="text-gray-500 mt-2">A comprehensive blueprint for planning and executing a successful book launch.</p><a href="blog-2.html" class="inline-block mt-4 text-teal font-semibold hover:underline">Read Full Article →</a></div></div>
+                    <div class="bg-white rounded-xl overflow-hidden shadow-md hover-scale"><div class="p-6"><p class="text-teal text-sm font-semibold">January 5, 2024 • 10 min read</p><h3 class="text-xl font-bold mt-2">How to Build a Loyal Reader Base</h3><p class="text-gray-500 mt-2">Learn email marketing strategies that turn readers into lifelong fans.</p><a href="blog-3.html" class="inline-block mt-4 text-teal font-semibold hover:underline">Read Full Article →</a></div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Get In Touch / Contact Section - WORKING EMAIL FORM -->
+        <section id="contact" class="py-20 bg-white">
+            <div class="container mx-auto px-4 md:px-6">
+                <div class="grid lg:grid-cols-2 gap-12">
+                    <div>
+                        <h2 class="text-3xl font-bold text-navy mb-6">Get In Touch</h2>
+                        <form id="contactForm" class="space-y-5">
+                            <div>
+                                <label class="block text-gray-700 font-medium mb-2">Your Full Name *</label>
+                                <input type="text" id="fullName" required class="w-full border border-gray-300 rounded-lg p-3 focus:ring-2 focus:ring-teal focus:border-teal outline-none">
+                            </div>
+                            <div>
+                                <label class="block text-gray-700 font-medium mb-2">Email Address *</label>
+                                <input type="email" id="emailAddress" required class="w-full border border-gray-300 rounded-lg p-3 focus:ring-2 focus:ring-teal focus:border-teal outline-none">
+                            </div>
+                            <div>
+                                <label class="block text-gray-700 font-medium mb-2">Phone Number (optional)</label>
+                                <input type="tel" id="phoneNumber" class="w-full border border-gray-300 rounded-lg p-3 focus:ring-2 focus:ring-teal focus:border-teal outline-none">
+                            </div>
+                            <div>
+                                <label class="block text-gray-700 font-medium mb-2">Book Title / Genre</label>
+                                <input type="text" id="bookTitle" class="w-full border border-gray-300 rounded-lg p-3 focus:ring-2 focus:ring-teal focus:border-teal outline-none">
+                            </div>
+                            <div>
+                                <label class="block text-gray-700 font-medium mb-2">Your Message *</label>
+                                <textarea id="userMessage" rows="4" required class="w-full border border-gray-300 rounded-lg p-3 focus:ring-2 focus:ring-teal focus:border-teal outline-none"></textarea>
+                            </div>
+                            <button type="submit" class="bg-teal text-navy font-bold px-6 py-3 rounded-full hover:bg-teal/80 transition hover:shadow-lg">Send Message →</button>
+                            <div id="formStatus" class="text-sm mt-2"></div>
+                        </form>
+                    </div>
+                    <div class="bg-lightbg p-8 rounded-2xl">
+                        <h3 class="text-2xl font-bold mb-4">Contact Information</h3>
+                        <p class="flex items-center gap-2 mb-3">📧 <strong class="text-teal break-all">sofiawilkinston.book.amazon@gmail.com</strong></p>
+                        <p class="mb-3">⏰ Business Hours: Monday - Friday, 9:00 AM - 6:00 PM EST</p>
+                        <p class="mb-3">🌍 Service Areas: <strong class="text-teal">Remote Services Worldwide</strong></p>
+                        <div class="flex gap-4 mt-6 pt-4 border-t border-gray-200">
+                            <a href="#" class="text-navy hover:text-teal transition text-2xl">📘</a>
+                            <a href="#" class="text-navy hover:text-teal transition text-2xl">🐦</a>
+                            <a href="#" class="text-navy hover:text-teal transition text-2xl">📷</a>
+                            <a href="#" class="text-navy hover:text-teal transition text-2xl">🔗</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-navy text-white pt-12 pb-6">
+        <div class="container mx-auto px-4 md:px-6">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div><div class="text-2xl font-bold mb-4">SofiaWilkinston</div><p class="text-gray-300 text-sm">Transforming books into bestsellers with proven marketing strategies.</p></div>
+                <div><h4 class="font-bold mb-4">Quick Links</h4><ul class="space-y-2 text-sm text-gray-300"><li><a href="index.html" class="hover:text-teal transition">Home</a></li><li><a href="about.html" class="hover:text-teal transition">About</a></li><li><a href="services.html" class="hover:text-teal transition">Services</a></li><li><a href="blog.html" class="hover:text-teal transition">Blog</a></li></ul></div>
+                <div><h4 class="font-bold mb-4">Contact</h4><ul class="space-y-2 text-sm text-gray-300"><li><a href="mailto:sofiawilkinston.book.amazon@gmail.com" class="hover:text-teal transition break-all">sofiawilkinston.book.amazon@gmail.com</a></li><li>Remote Services Worldwide</li><li>Mon-Fri: 9am-6pm EST</li></ul></div>
+                <div><h4 class="font-bold mb-4">Follow Us</h4><div class="flex space-x-4"><a href="#" class="text-gray-300 hover:text-teal transition text-2xl">📘</a><a href="#" class="text-gray-300 hover:text-teal transition text-2xl">🐦</a><a href="#" class="text-gray-300 hover:text-teal transition text-2xl">📷</a><a href="#" class="text-gray-300 hover:text-teal transition text-2xl">🔗</a></div></div>
+            </div>
+            <div class="border-t border-gray-700 pt-6 text-center text-sm text-gray-400">© 2026 SofiaWilkinston. All Rights Reserved. | Remote Services Worldwide</div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const closeMobileMenu = document.getElementById('closeMobileMenu');
+        const mobileMenu = document.getElementById('mobileMenu');
+        
+        if(mobileMenuBtn) {
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.remove('translate-x-full');
+                mobileMenu.classList.add('translate-x-0');
+                document.body.style.overflow = 'hidden';
+            });
+        }
+        if(closeMobileMenu) {
+            closeMobileMenu.addEventListener('click', () => {
+                mobileMenu.classList.add('translate-x-full');
+                mobileMenu.classList.remove('translate-x-0');
+                document.body.style.overflow = 'auto';
+            });
+        }
+        document.querySelectorAll('#mobileMenu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('translate-x-full');
+                mobileMenu.classList.remove('translate-x-0');
+                document.body.style.overflow = 'auto';
+            });
+        });
+        
+        // File upload
+        const fileInput = document.getElementById('coverUpload');
+        const dropzone = document.getElementById('dropzone');
+        const uploadBtn = document.getElementById('uploadBtn');
+        const previewContainer = document.getElementById('previewContainer');
+        const previewImg = document.getElementById('previewImg');
+        
+        function handleFile(file) {
+            if(file && (file.type === 'image/jpeg' || file.type === 'image/png') && file.size <= 5*1024*1024) {
+                const reader = new FileReader();
+                reader.onload = (e) => { previewImg.src = e.target.result; previewContainer.classList.remove('hidden'); };
+                reader.readAsDataURL(file);
+            } else { alert('Please upload JPG/PNG max 5MB'); }
+        }
+        if(uploadBtn) {
+            uploadBtn.addEventListener('click', () => fileInput.click());
+            fileInput.addEventListener('change', (e) => { if(e.target.files[0]) handleFile(e.target.files[0]); });
+            dropzone.addEventListener('dragover', (e) => { e.preventDefault(); dropzone.classList.add('border-teal-600'); });
+            dropzone.addEventListener('dragleave', () => dropzone.classList.remove('border-teal-600'));
+            dropzone.addEventListener('drop', (e) => { e.preventDefault(); dropzone.classList.remove('border-teal-600'); const file = e.dataTransfer.files[0]; if(file) handleFile(file); });
+        }
+        
+        // WORKING CONTACT FORM - SENDS EMAIL DIRECTLY
+        const contactForm = document.getElementById('contactForm');
+        const formStatus = document.getElementById('formStatus');
+        
+        if(contactForm) {
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                const name = document.getElementById('fullName').value.trim();
+                const email = document.getElementById('emailAddress').value.trim();
+                const phone = document.getElementById('phoneNumber').value.trim();
+                const book = document.getElementById('bookTitle').value.trim();
+                const message = document.getElementById('userMessage').value.trim();
+                
+                if(!name || !email || !message) {
+                    formStatus.innerHTML = '<span class="text-red-600">⚠️ Please fill in all required fields.</span>';
+                    return;
+                }
+                
+                if(!email.match(/^[^\s@]+@([^\s@]+\.)+[^\s@]+$/)) {
+                    formStatus.innerHTML = '<span class="text-red-600">⚠️ Please enter a valid email address.</span>';
+                    return;
+                }
+                
+                const subject = encodeURIComponent(`Book Marketing Inquiry from ${name}`);
+                const body = encodeURIComponent(
+                    `━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n` +
+                    `NEW INQUIRY FROM SOFIAWILKINSTON WEBSITE\n` +
+                    `━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n` +
+                    `Name: ${name}\n` +
+                    `Email: ${email}\n` +
+                    `Phone: ${phone || 'Not provided'}\n` +
+                    `Book Title/Genre: ${book || 'Not specified'}\n\n` +
+                    `Message:\n${message}\n\n` +
+                    `━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n` +
+                    `Sent from SofiaWilkinston website contact form\n` +
+                    `Please respond within 24 hours.\n` +
+                    `━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━`
+                );
+                
+                window.location.href = `mailto:sofiawilkinston.book.amazon@gmail.com?subject=${subject}&body=${body}`;
+                
+                formStatus.innerHTML = '<span class="text-green-600">✓ Opening your email client. Please click Send to complete.</span>';
+                
+                setTimeout(() => {
+                    document.getElementById('fullName').value = '';
+                    document.getElementById('emailAddress').value = '';
+                    document.getElementById('phoneNumber').value = '';
+                    document.getElementById('bookTitle').value = '';
+                    document.getElementById('userMessage').value = '';
+                    setTimeout(() => { formStatus.innerHTML = ''; }, 5000);
+                }, 1000);
+            });
+        }
+        
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const href = this.getAttribute('href');
+                if(href === "#" || href === "") return;
+                const target = document.querySelector(href);
+                if(target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth' }); }
+            });
+        });
+        
+        // Auto-scroll testimonial
+        const carousel = document.querySelector('.testimonial-carousel');
+        if(carousel) {
+            let scrollAmount = 0;
+            let interval = setInterval(() => {
+                if(carousel.scrollWidth > carousel.clientWidth) {
+                    scrollAmount += 1;
+                    if(scrollAmount >= carousel.scrollWidth - carousel.clientWidth) scrollAmount = 0;
+                    carousel.scrollTo({ left: scrollAmount, behavior: 'smooth' });
+                }
+            }, 5000);
+            carousel.addEventListener('mouseenter', () => clearInterval(interval));
+            carousel.addEventListener('mouseleave', () => { interval = setInterval(() => {
+                if(carousel.scrollWidth > carousel.clientWidth) {
+                    scrollAmount += 1;
+                    if(scrollAmount >= carousel.scrollWidth - carousel.clientWidth) scrollAmount = 0;
+                    carousel.scrollTo({ left: scrollAmount, behavior: 'smooth' });
+                }
+            }, 5000); });
+        }
+    </script>
+</body>
+</html>
